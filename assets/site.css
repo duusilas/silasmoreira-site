@@ -975,12 +975,16 @@ dialog.privacy{max-height:calc(100vh - 2rem);max-height:calc(100dvh - 2rem)}
 
 @media (prefers-reduced-motion:reduce){.rotator span,.tabpanel{filter:none!important;animation:none}}
 
-/* Fundo de palco atrás de "Como posso participar" (foto Unsplash, a preto e branco, em /assets/fotos/) */
-#formatos{position:relative;isolation:isolate}
-#formatos::before{content:"";position:absolute;inset:0 0 auto 0;height:min(780px,100%);z-index:-1;pointer-events:none;
+/* Página Em palco: foto de auditório (Unsplash, preto e branco, em /assets/fotos/) no topo */
+.stage-hero{background:var(--ink)}
+.stage-hero::before{display:none}
+.stage-hero .glow{display:none}
+.stage-hero .stage-bg{position:absolute;inset:0;z-index:-1;pointer-events:none;
   background:
-    linear-gradient(180deg,rgba(10,18,80,0) 55%,var(--paper) 100%),
-    linear-gradient(100deg,rgba(10,18,80,.94) 0%,rgba(10,18,80,.8) 45%,rgba(10,18,80,.5) 100%),
-    url("/assets/fotos/palco-auditorio.webp") 60% 65%/cover no-repeat}
-#formatos > .wrap > .head h2,#formatos > .wrap > .head p{color:#fff}
-#formatos > .wrap > .head p{opacity:.85}
+    linear-gradient(180deg,rgba(10,18,80,0) 60%,rgba(10,18,80,.6) 100%),
+    linear-gradient(100deg,rgba(10,18,80,.95) 0%,rgba(10,18,80,.8) 45%,rgba(10,18,80,.45) 100%),
+    url("/assets/fotos/palco-auditorio.webp") 60% 62%/cover no-repeat}
+.stage-hero h1,.stage-hero .crumbs,.stage-hero .crumbs a{color:#fff}
+.stage-hero .lede{color:rgba(255,255,255,.85)}
+.stage-hero .wrap{padding-block:clamp(1rem,4vw,3rem)}
+.stage-hero + .sec{padding-top:clamp(2.5rem,5vw,4rem)!important}
