@@ -988,3 +988,42 @@ dialog.privacy{max-height:calc(100vh - 2rem);max-height:calc(100dvh - 2rem)}
 .stage-hero .lede{color:rgba(255,255,255,.85)}
 .stage-hero .wrap{padding-block:clamp(1rem,4vw,3rem)}
 .stage-hero + .sec{padding-top:clamp(2.5rem,5vw,4rem)!important}
+
+/* Topos com foto (Unsplash, preto e branco, em /assets/fotos/) + degradê azul-escuro */
+.photo-hero{position:relative;isolation:isolate;overflow:hidden;background:var(--ink);color:#fff}
+.photo-hero::before,.photo-hero .glow{display:none}
+.photo-bg{position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:
+    linear-gradient(180deg,rgba(10,18,80,0) 60%,rgba(10,18,80,.6) 100%),
+    linear-gradient(100deg,rgba(10,18,80,.95) 0%,rgba(10,18,80,.82) 45%,rgba(10,18,80,.5) 100%),
+    var(--img) var(--pos,center)/cover no-repeat}
+.photo-hero :is(h1,.crumbs,.crumbs a,.meta),.photo-hero > .wrap > .head :is(h2,p){color:#fff}
+.photo-hero .lede{color:rgba(255,255,255,.85)}
+.photo-hero .pill{background:rgba(255,255,255,.14);color:#fff}
+.photo-hero .toc a{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4)}
+.photo-hero .toc a:hover{background:rgba(255,255,255,.12);box-shadow:inset 0 0 0 1.5px #fff}
+.photo-hero + .sec[style*="padding-top:0"]{padding-top:clamp(2.5rem,5vw,4rem)!important}
+.sec.ink.photo-hero .photo-bg{opacity:.9}
+
+/* Laboratório: cartões com foto intercalados com os desenhos */
+.tcard .ph{aspect-ratio:4/3}
+.tcard:hover .ph img{transform:scale(1.05)}
+
+/* Artigo: foto a meio do texto */
+.mid-photo{margin:2.5rem 0;border-radius:24px;overflow:hidden;aspect-ratio:16/9}
+.mid-photo img{display:block;width:100%;height:100%;object-fit:cover}
+
+/* Sobre: São Paulo → Porto */
+.duo{display:grid;grid-template-columns:1fr auto 1fr;gap:1rem;align-items:center;margin-top:2.2rem}
+.duo figure{margin:0;position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/3}
+.duo img{display:block;width:100%;height:100%;object-fit:cover}
+.duo figcaption{position:absolute;left:.8rem;bottom:.8rem;padding:.25rem .75rem;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;font-size:.85rem}
+.duo-arrow{font-size:1.8rem;font-weight:800;color:var(--cobalt)}
+@media (max-width:600px){.duo{grid-template-columns:1fr}.duo-arrow{justify-self:center;transform:rotate(90deg)}}
+
+/* E-book: foto de telemóvel à noite, fundida no azul do topo */
+.eb-photo{position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:linear-gradient(90deg,#1F2BFF 0%,#1F2BFF 30%,rgba(31,43,255,.55) 65%,rgba(31,43,255,.35) 100%),url("/assets/fotos/hero-telemovel.webp") 70% center/cover no-repeat;
+  mix-blend-mode:normal}
+.eb-hero > .wrap{position:relative;z-index:1}
+@media (max-width:880px){.eb-photo{background:linear-gradient(180deg,rgba(31,43,255,.5),#1F2BFF 70%),url("/assets/fotos/hero-telemovel.webp") 60% top/cover no-repeat}}
