@@ -974,3 +974,13 @@ dialog.privacy{max-height:calc(100vh - 2rem);max-height:calc(100dvh - 2rem)}
 .tech-bg:not(.ink)::before,.orbit .ring,.pf-ring{mix-blend-mode:multiply}
 
 @media (prefers-reduced-motion:reduce){.rotator span,.tabpanel{filter:none!important;animation:none}}
+
+/* Fundo de palco atrás de "Como posso participar" (foto Unsplash, a preto e branco, em /assets/fotos/) */
+#formatos{position:relative;isolation:isolate}
+#formatos::before{content:"";position:absolute;inset:0 0 auto 0;height:min(780px,100%);z-index:-1;pointer-events:none;
+  background:
+    linear-gradient(180deg,rgba(10,18,80,0) 55%,var(--paper) 100%),
+    linear-gradient(100deg,rgba(10,18,80,.94) 0%,rgba(10,18,80,.8) 45%,rgba(10,18,80,.5) 100%),
+    url("/assets/fotos/palco-auditorio.webp") 60% 65%/cover no-repeat}
+#formatos > .wrap > .head h2,#formatos > .wrap > .head p{color:#fff}
+#formatos > .wrap > .head p{opacity:.85}

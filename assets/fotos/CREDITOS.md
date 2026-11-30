@@ -12,5 +12,6 @@ Todas do Unsplash (licença Unsplash: uso gratuito, sem atribuição obrigatóri
 | caso-leiloes.webp | images.unsplash.com/photo-1506521781263-d8422e82f27a |
 | caso-retail.webp | images.unsplash.com/photo-1578916171728-46686eac8d58 |
 | caso-social.webp | images.unsplash.com/photo-1611843467160-25afb8df1074 |
+| palco-auditorio.webp | images.unsplash.com/photo-1771911654088-36080143c3bd (a preto e branco e espelhada) |
 
 Fotos do Silas em eventos: pendentes (ele vai enviar). Não usar fotos de banco em "Temas e encontros".
