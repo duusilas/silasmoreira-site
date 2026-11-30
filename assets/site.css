@@ -518,6 +518,13 @@ dialog.privacy::backdrop{background:rgba(10,18,80,.5);backdrop-filter:blur(4px)}
 .acard h3{font-size:1.25rem;letter-spacing:-.025em;line-height:1.2}
 .acard p{margin:0;color:var(--ink-2);font-size:.97rem}
 .acard .go{margin-top:auto;padding-top:.6rem;font-weight:700;font-size:.94rem}
+/* Fotografias nos cartões (Unsplash, guardadas em /assets/fotos/) */
+.ph{position:relative;overflow:hidden;background:var(--paper)}
+.ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .7s var(--spring)}
+.acard .ph{margin:-1.5rem -1.5rem .5rem;aspect-ratio:2/1;border-radius:26px 26px 0 0}
+.case .ph{aspect-ratio:4/3}
+.acard:hover .ph img,.case:hover .ph img{transform:scale(1.05)}
+@media (prefers-reduced-motion:reduce){.ph img{transition:none}}
 .acard.hl{background:var(--cobalt);color:var(--white);box-shadow:none}.acard.hl .meta,.acard.hl p{color:rgba(255,255,255,.8)}.acard.hl .cat{color:var(--neon)}
 
 /* "sobre" ilustrado: rota São Paulo → Porto */
