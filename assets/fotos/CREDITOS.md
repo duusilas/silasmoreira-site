@@ -21,7 +21,5 @@ Todas do Unsplash (licença Unsplash: uso gratuito, sem atribuição obrigatóri
 | lab-ebook.webp | images.unsplash.com/photo-1514575110897-1253ff7b2ccb |
 | lab-guia.webp | images.unsplash.com/photo-1501618669935-18b6ecb13d6d |
 | artigo-caderno.webp | images.unsplash.com/photo-1761322572550-967ea8c0bfd9 |
-| sobre-sao-paulo.webp | images.unsplash.com/photo-1645918899630-85e2f3132a84 |
-| sobre-porto.webp | images.unsplash.com/photo-1591040973846-61888c2de010 |
 
 Fotos do Silas em eventos: pendentes (ele vai enviar). Não usar fotos de banco em "Temas e encontros".
