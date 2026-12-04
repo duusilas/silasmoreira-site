@@ -1034,3 +1034,25 @@ dialog.privacy{max-height:calc(100vh - 2rem);max-height:calc(100dvh - 2rem)}
 .orb-card .case-link{margin-top:.4rem}
 .orb-note{width:var(--wrap);max-width:none;margin:1.5rem auto 0;text-align:center;font-size:.85rem;color:rgba(255,255,255,.6)}
 @media (max-width:640px){.orb-res li{font-size:.9rem}}
+
+/* "O meu lado B": moldura em gota, botão e janela com vídeo (dez 2026) */
+.pf-b::before,.pf-b .pf-ring{display:none}
+.pf-b img{border-radius:50% 50% 50% 18px;box-shadow:0 30px 60px -28px rgba(10,18,80,.45)}
+.lb-btn{position:absolute;left:-14px;bottom:9%;display:inline-flex;align-items:center;gap:.5rem;border:0;cursor:pointer;background:var(--pink);color:#fff;font:inherit;font-weight:800;font-size:.95rem;padding:.7rem 1.1rem;border-radius:999px;box-shadow:0 14px 30px -12px rgba(255,46,147,.7);transition:transform .25s var(--spring)}
+.lb-btn:hover{transform:translateY(-2px) rotate(-2deg)}.lb-btn svg{width:18px;height:18px}
+.lb-btn .pulse{width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.35);animation:lbpulse 1.8s ease-in-out infinite}
+@keyframes lbpulse{50%{box-shadow:0 0 0 7px rgba(255,255,255,.1)}}
+dialog.lb{border:0;padding:0;width:min(1000px,94vw);max-height:92vh;border-radius:28px;background:var(--paper);color:var(--ink);overflow:auto}
+dialog.lb::backdrop{background:rgba(10,18,80,.72)}
+.lb-x{all:unset;cursor:pointer;position:absolute;top:16px;right:16px;z-index:5;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--ink);box-shadow:0 6px 18px -8px rgba(10,18,80,.4)}
+.lb-x svg{width:20px;height:20px}.lb-x:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.lb-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)}
+.lbs{position:relative;min-height:560px;height:100%;background:var(--ink);overflow:hidden;border-radius:28px 0 0 28px}
+.lbv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.lb-txt{padding:2.4rem 2.2rem 2rem;display:flex;flex-direction:column;gap:.9rem}
+.lb-txt small.k{font-weight:800;font-size:.75rem;letter-spacing:.08em;color:var(--pink)}
+.lb-txt h2{font-size:clamp(2rem,3.6vw,2.7rem);margin:.3rem 0 0}
+.lb-txt p{margin:0;color:var(--ink-2);line-height:1.62;font-size:1rem}.lb-txt p.strong{color:var(--ink);font-weight:700}
+.lb-cta{margin-top:.4rem;align-self:flex-start;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:.75rem 1.2rem;border-radius:999px}
+@media (max-width:760px){.lb-grid{grid-template-columns:1fr}.lbs{min-height:0;height:auto;aspect-ratio:1;border-radius:22px 22px 0 0}.lb-txt{padding:1.5rem 1.4rem 1.6rem}dialog.lb{border-radius:22px}.lb-btn{left:-6px}}
+@media (prefers-reduced-motion:reduce){.lb-btn .pulse{animation:none}}

@@ -247,5 +247,18 @@
     }
   }
 
+
+  const lb = $('dialog.lb');
+  if (lb) {
+    const v = $('video', lb), opener = $('[data-lb-open]');
+    const close = () => { lb.close(); };
+    lb.addEventListener('close', () => { if (v) v.pause(); if (opener) opener.focus(); });
+    if (opener) opener.addEventListener('click', () => {
+      lb.showModal();
+      if (v && !matchMedia('(prefers-reduced-motion: reduce)').matches) v.play().catch(() => {});
+    });
+    $('[data-lb-close]', lb).addEventListener('click', close);
+    lb.addEventListener('click', e => { if (e.target === lb) close(); });
+  }
   $$('[data-year]').forEach(el => el.textContent = new Date().getFullYear());
 }
