@@ -1019,3 +1019,18 @@ dialog.privacy{max-height:calc(100vh - 2rem);max-height:calc(100dvh - 2rem)}
   -webkit-mask-image:linear-gradient(90deg,transparent 15%,#000 55%);mask-image:linear-gradient(90deg,transparent 15%,#000 55%)}
 .eb-hero > .wrap{position:relative;z-index:1}
 @media (max-width:880px){.eb-photo{-webkit-mask-image:linear-gradient(180deg,#000 10%,transparent 60%);mask-image:linear-gradient(180deg,#000 10%,transparent 60%)}}
+
+/* Resultados por empresa no carrossel do percurso (dez 2026) */
+.orb-card{min-height:auto}
+.orb-res{margin-top:.6rem;padding-top:1rem;border-top:1.5px dashed rgba(255,255,255,.18);display:flex;flex-direction:column;gap:.55rem}
+.orb-item.on .orb-res{border-top-color:var(--line)}
+.orb-res .k{font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--pink)}
+.orb-res strong{font-size:1.05rem;line-height:1.25}
+.orb-res ul{list-style:none;margin:.2rem 0 0;padding:0;display:flex;flex-direction:column;gap:.5rem}
+.orb-res li{display:flex;gap:.6rem;align-items:flex-start;font-size:.94rem;line-height:1.4}
+.orb-res li i{flex:0 0 26px;height:26px;border-radius:50%;display:grid;place-items:center;background:rgba(43,255,136,.14);color:var(--neon);transition:background .4s,color .4s}
+.orb-item.on .orb-res li i{background:var(--neon);color:var(--ink)}
+.orb-res li svg{width:15px;height:15px}
+.orb-card .case-link{margin-top:.4rem}
+.orb-note{width:var(--wrap);max-width:none;margin:1.5rem auto 0;text-align:center;font-size:.85rem;color:rgba(255,255,255,.6)}
+@media (max-width:640px){.orb-res li{font-size:.9rem}}
